@@ -1,0 +1,6 @@
+{
+  "name": "AI HR Recruitment Assistant",
+  "description": "An AI-powered recruitment assistant for the Institute of Aviation Engineering and Technology, featuring intelligent resume parsing, CV-job requirement matching, bilingual support, and comprehensive HR analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
